@@ -15,10 +15,10 @@ I’ve completed the coursework for Higher Vocational Training in **Multiplatfor
 
 ## Featured work
 
-### CleanStream
+### [CleanStream](https://github.com/xesgan/cleanstream)
 Java Swing multimedia application with cloud synchronization, REST API integration, JWT authentication, background processing and a layered architecture.
 
-### MediaPolling
+### [MediaPolling](https://github.com/xesgan/MediaPolling)
 Reusable JavaBean component for polling a REST API, detecting new media incrementally and notifying clients through custom events.
 
 ## Currently
