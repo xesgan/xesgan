@@ -2,7 +2,7 @@
 
 Junior Java developer focused on **backend and software engineering**.
 
-I recently completed a Higher Vocational Degree in **Multiplatform Application Development (DAM)** and I'm currently strengthening my backend profile through Java projects and hands-on work with APIs, databases, concurrency and application architecture.
+I’ve completed the coursework for Higher Vocational Training in **Multiplatform Application Development (DAM)**. My industry placement (FCT) and final project are still pending, while I continue strengthening my backend profile through Java projects and hands-on work with APIs, databases, concurrency and application architecture.
 
 ## Tech
 
