@@ -1,31 +1,46 @@
 # Hi, I'm Elias 👋
 
-Junior Java developer focused on **backend and software engineering**.
+Junior Software Engineer with hands-on experience in **QA automation and Java backend development**, and a growing interest in full-stack engineering.
 
-I’ve completed the coursework for Higher Vocational Training in **Multiplatform Application Development (DAM)**. My industry placement (FCT) and final project are still pending, while I continue strengthening my backend profile through Java projects and hands-on work with APIs, databases, concurrency and application architecture.
+Currently completing my industry placement at Bitbox, where I work on automated regression testing for web and Android applications in an international retail environment.
 
-## Tech
+📍 Relocating to Zurich, Switzerland — January 2027.
 
-- **Java** · OOP · Collections · Streams · Concurrency
-- **REST APIs** · HTTP · JSON · JWT
-- **SQL** · PostgreSQL · MySQL · MongoDB
-- **Maven** · Git · Linux
-- **JPA / Hibernate** · JDBC
-- **Flutter / Dart**
+## Technical Skills
 
-## Featured work
+- **Quality Assurance:** Selenium, Appium, JUnit, Postman
+- **Backend:** Java, Spring Boot, REST APIs, JPA, Hibernate
+- **Frontend:** React, JavaScript (basic)
+- **Databases:** SQL, PostgreSQL, MySQL
+- **DevOps & Tools:** Docker, Git, Maven, GitHub Actions, Linux
+
+## Featured Projects
+
+### [OpsFlow](https://github.com/xesgan/opsflow)
+
+[![OpsFlow CI](https://github.com/xesgan/opsflow/actions/workflows/ci.yml/badge.svg)](https://github.com/xesgan/opsflow/actions/workflows/ci.yml)
+
+Full-stack work order management application featuring REST APIs, domain validation, controlled state transitions, JWT authentication, role-based access control, automated backend testing and CI/CD.
+
+Java · Spring Boot · React · PostgreSQL · Docker
 
 ### [CleanStream](https://github.com/xesgan/cleanstream)
-Java Swing multimedia application with cloud synchronization, REST API integration, JWT authentication, background processing and a layered architecture.
+
+Java desktop application integrating local media management with remote REST APIs, asynchronous operations, session persistence and JWT authentication.
+
+Java · Swing · REST APIs · Maven · Concurrency
 
 ### [MediaPolling](https://github.com/xesgan/MediaPolling)
-Reusable JavaBean component for polling a REST API, detecting new media incrementally and notifying clients through custom events.
+
+Reusable Java component providing configurable REST API polling, incremental resource discovery and event-based communication. Integrated into CleanStream as a reusable component.
+
+Java · HTTP · JavaBeans · Event-driven communication
 
 ## Currently
 
-- Deepening my backend engineering skills
-- Moving toward **Java + Spring Boot**
-- Preparing for my first professional software engineering experience
+- Completing my Higher Vocational Training in Multiplatform Application Development (DAM).
+- Expanding my knowledge of frontend development and automated testing.
+- Learning German.
 
 ## Languages
 
